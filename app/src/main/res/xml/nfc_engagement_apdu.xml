@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/app_name"
+    android:requireDeviceUnlock="false">
+    <!-- Proprietary AID (not the standard NDEF AID D2760000850101, which collides with the phone's
+         built-in NFC connection-handover service and makes the wrong app answer the tap). -->
+    <aid-group android:category="other" android:description="@string/app_name">
+        <aid-filter android:name="F04D444F4356" />
+    </aid-group>
+</host-apdu-service>
